@@ -95,3 +95,12 @@ Quality:      Pytest · Ruff · Mypy · Clean Architecture · Observability & St
 - **Email:** [moises.costa12345@gmail.com](mailto:moises.costa12345@gmail.com)
 - **LinkedIn:** [linkedin.com/in/moises-costa-rj](https://www.linkedin.com/in/moises-costa-rj/)
 - **Time Zone:** Rio de Janeiro, Brazil (UTC-3 / EDT-1) — *Smooth business hours overlap with US (EST/PST) and European (CET) teams.*
+
+<details>
+<summary>Histórico de governança da conta Finish-Him</summary>
+
+Na consolidação registrada no antigo repositório `.github`, `Finish-Him` guardava o perfil público e o histórico de governança; `finish-him-monorepo` reunia projetos, ferramentas, estudos e dados privados; e `workspace-meta` documentava o workspace local.
+
+Os históricos dos repositórios anteriores foram incorporados ao monorepo. Antes da remoção dos repositórios de origem, as branches legadas relevantes foram preservadas como tags `legacy/...`. A consolidação não abrangia os produtos da [Msc-Company-Org](https://github.com/Msc-Company-Org) nem os projetos institucionais do [Detran-RJ](https://github.com/Detran-RJ).
+
+</details>
