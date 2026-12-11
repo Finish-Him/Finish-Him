@@ -33,25 +33,22 @@ Quality:      Pytest · Ruff · Mypy · Clean Architecture · Observability & St
 
 ## 🏛️ Featured Engineering Case Studies
 
-### 🔍 [Atlas — Institutional Semantic Search & Asset Governance](https://github.com/Finish-Him)
-- **Architecture:** Hybrid search microservice combining **PostgreSQL + pgvector (HNSW)** with Full-Text Search via Reciprocal Rank Fusion (RRF).
-- **Impact:** Cut query retrieval latency from minutes to **<200ms** across millions of state records with **4.8x recall improvement**.
-- *Stack:* `Python 3.12` · `FastAPI` · `PostgreSQL` · `pgvector` · `Docker` · `Redis`
+### 🔍 [Atlas — Semantic Search](https://cendarlab.com/work/atlas)
+Semantic search for institutional asset information, built to help teams navigate complex records. Internal project: institutional records and source code are not published.
 
-### 📄 [Logos — Enterprise Document Intelligence & Schema Extraction](https://github.com/Finish-Him)
-- **Architecture:** Automated PDF ingestion and data extraction pipeline using **LLM Tool Calling** and **Pydantic v2** validation with self-healing correction loops.
-- **Impact:** Achieved **99.2% schema validation accuracy**, reducing manual document data entry time by **85%**.
-- *Stack:* `Python` · `FastAPI` · `Pydantic v2` · `Claude/OpenAI APIs` · `Pytest`
+### 📄 [Logos — Document Extraction](https://cendarlab.com/work/logos)
+Structured extraction that turns complex documents into validated, usable data: structured JSON checked against Pydantic data contracts before it goes downstream. Internal project; examples discussed in interviews use synthetic data.
 
-### ⚡ [MSC Autonomous AI Gateway — Event-Driven Agent Orchestration](https://github.com/Finish-Him)
-- **Architecture:** Dual-engine architecture (**Bun** perimeter ingestion + **FastAPI** reasoning core) connected to messaging protocols (Evolution API for WhatsApp).
-- **Impact:** Processes thousands of real-time webhooks with **sub-1.2s agentic responses**, handling automated qualification, dynamic pricing, and CRM sync with zero message loss.
-- *Stack:* `Bun` · `FastAPI` · `PostgreSQL` · `Redis` · `Docker` · `Evolution API`
+### ⚡ [AI Gateway — LLM Infrastructure](https://cendarlab.com/work/gateway)
+A common entry point for model calls, with attention to validation, observability and cost. Internal engineering work.
 
-### ⚖️ [Artemis & Arquimedes — Domain-Specific GenAI Tutoring Engines](https://github.com/Finish-Him)
-- **Architecture:** Specialized vertical RAG engines with multi-stage retrieval, cross-encoder re-ranking, and deterministic legal/STEM citation guardrails.
-- **Impact:** Reduced hallucination rates to **<1.5%** on rigorous multi-step legal reasoning benchmarks.
-- *Stack:* `Python` · `RAG` · `LangGraph` · `pgvector` · `Hugging Face Datasets`
+### ⚖️ [Artemis — Constitutional-Law Tutor](https://cendarlab.com/work/artemis)
+An AI tutor for the second phase of Brazil's OAB bar exam, focused on legal reasoning and written answers.
+
+### 📐 [Arquimedes — Mathematics Study Assistant](https://cendarlab.com/work/arquimedes)
+A RAG-based mathematics tutor and study assistant for structured learning workflows.
+
+*No unverified latency, savings or accuracy claims are used in this portfolio.*
 
 ---
 
@@ -94,7 +91,7 @@ Quality:      Pytest · Ruff · Mypy · Clean Architecture · Observability & St
 
 - **Email:** [moises.costa12345@gmail.com](mailto:moises.costa12345@gmail.com)
 - **LinkedIn:** [linkedin.com/in/moises-costa-rj](https://www.linkedin.com/in/moises-costa-rj/)
-- **Time Zone:** Rio de Janeiro, Brazil (UTC-3 / EDT-1) — *Smooth business hours overlap with US (EST/PST) and European (CET) teams.*
+- **Time Zone:** Rio de Janeiro, Brazil (UTC-3) — *Smooth business hours overlap with US (EST/PST) and European (CET) teams.*
 
 <details>
 <summary>Histórico de governança da conta Finish-Him</summary>
